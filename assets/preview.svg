@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="50%" stop-color="#E8EEF5"/>
+      <stop offset="100%" stop-color="#DCE4F0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .sans { font-family: "Segoe UI", "Microsoft YaHei UI", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: "Cascadia Code", "Consolas", "Segoe UI", monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1040" height="560" rx="20" fill="url(#bgGrad)"/>
+  <circle cx="980" cy="60" r="115" fill="#3884FF" opacity="0.08"/>
+  <circle cx="70" cy="510" r="125" fill="#10B981" opacity="0.08"/>
+
+  <!-- Top Showcase Header -->
+  <g transform="translate(52, 24)">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="28" height="28">
+      <defs>
+        <linearGradient id="b-metal" x1="0" y1="0" x2="0.54" y2="1"><stop offset="0" stop-color="#B7C3D4"/><stop offset="0.5" stop-color="#242935"/><stop offset="1" stop-color="#151926"/></linearGradient>
+        <linearGradient id="b-graphite" x1="0.22" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#404654"/><stop offset="0.67" stop-color="#141722"/><stop offset="1" stop-color="#0B0D15"/></linearGradient>
+        <linearGradient id="b-glass" x1="0.22" y1="0" x2="0.59" y2="1"><stop offset="0" stop-color="#D9FAFF"/><stop offset="0.33" stop-color="#70CDFF"/><stop offset="0.67" stop-color="#3884FF"/><stop offset="1" stop-color="#2450F5"/></linearGradient>
+      </defs>
+      <path fill="url(#b-metal)" d="M128 5 C235 5 251 5 251 128 S251 251 128 251 5 251 5 128 5 5 128 5Z"/>
+      <path fill="url(#b-graphite)" d="M128 8 C232 8 248 8 248 128 S248 248 128 248 8 248 8 128 8 8 128 8Z"/>
+      <path fill="url(#b-glass)" d="M51 140 L70 81 Q76 62 98 62 H183 Q214 62 207 90 L191 150 Q186 169 165 169 H74 Q42 169 51 140Z"/>
+      <path fill="#0B162C" d="M85 90 H113 L139 129 H168 L163 146 H130 L104 107 H80 Z M130 90 H179 L174 107 H142Z"/>
+    </svg>
+    <text x="38" y="20" class="sans" font-size="16" font-weight="700" fill="#0F172A">HotkeyDex</text>
+    <text x="130" y="20" class="sans" font-size="13" fill="#64748B">Modular Windows AI Workflow Hotkey Toolkit · 4 Independent Modules</text>
+    <rect x="815" y="2" width="120" height="24" rx="12" fill="#DBEAFE"/>
+    <text x="875" y="18" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#1D4ED8">~3 MB Idle RAM</text>
+  </g>
+
+  <!-- LEFT CARD: Module 1 - Codex Thread Picker Popup -->
+  <g transform="translate(52, 74)" filter="url(#cardShadow)">
+    <rect width="430" height="444" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <!-- Card Header -->
+    <rect x="0" y="0" width="430" height="56" rx="16" fill="#F8FAFC"/>
+    <rect x="0" y="40" width="430" height="16" fill="#F8FAFC"/>
+    <line x1="0" y1="56" x2="430" y2="56" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="24" cy="28" r="6" fill="#2563EB"/>
+    <text x="40" y="33" class="sans" font-size="14" font-weight="700" fill="#0F172A">01 · Codex 对话快捷选单</text>
+    <rect x="332" y="16" width="76" height="24" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="370" y="32" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#1D4ED8">Alt + C</text>
+
+    <!-- Mock Codex Input Box -->
+    <rect x="22" y="74" width="386" height="44" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="38" y="101" class="sans" font-size="13" fill="#2563EB" font-weight="600">@API Architecture Refactor</text>
+    <rect x="218" y="88" width="2" height="16" fill="#2563EB"/>
+    <text x="394" y="100" text-anchor="end" class="sans" font-size="11" fill="#94A3B8">SendText 无剪贴板</text>
+
+    <!-- Floating Picker Window -->
+    <g transform="translate(34, 132)" filter="url(#softShadow)">
+      <rect width="362" height="252" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="16" y="26" class="sans" font-size="11.5" fill="#64748B">Codex 活跃对话（点击或回车引用，Esc 关闭）</text>
+      <line x1="12" y1="36" x2="350" y2="36" stroke="#F1F5F9" stroke-width="1"/>
+
+      <!-- Selected Item -->
+      <rect x="10" y="44" width="342" height="34" rx="7" fill="#EFF6FF"/>
+      <circle cx="24" cy="61" r="3.5" fill="#2563EB"/>
+      <text x="36" y="66" class="sans" font-size="13" font-weight="600" fill="#1E3A8A">API Architecture Refactor</text>
+      <text x="340" y="65" text-anchor="end" class="mono" font-size="11" fill="#3B82F6">↵</text>
+
+      <!-- Other Items -->
+      <text x="36" y="102" class="sans" font-size="13" fill="#334155">v1.0.0 Release Checklist &amp; Docs</text>
+      <text x="36" y="138" class="sans" font-size="13" fill="#334155">WPF Settings Layout Polish</text>
+      <text x="36" y="174" class="sans" font-size="13" fill="#334155">Benchmark Data Visualization</text>
+      <text x="36" y="210" class="sans" font-size="13" fill="#334155">SQLite Read-Only Query Parser</text>
+      <line x1="12" y1="226" x2="350" y2="226" stroke="#F1F5F9" stroke-width="1"/>
+      <text x="16" y="243" class="sans" font-size="11" fill="#94A3B8">Source: ~/.codex/state_5.sqlite (?mode=ro) · 自动过滤已归档</text>
+    </g>
+
+    <!-- Bottom Pill Notes -->
+    <text x="22" y="418" class="sans" font-size="12" fill="#475569">• 直读本地 SQLite 活跃会话，与侧边栏 1:1 同步</text>
+    <text x="22" y="434" class="sans" font-size="12" fill="#475569">• 纯 Unicode 文本注入，绝不触发剪贴板监听工具</text>
+  </g>
+
+  <!-- RIGHT TOP CARD: Module 3 - Direct English Punctuation under Chinese IME -->
+  <g transform="translate(506, 74)" filter="url(#cardShadow)">
+    <rect width="482" height="196" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="0" y="0" width="482" height="50" rx="16" fill="#F8FAFC"/>
+    <rect x="0" y="34" width="482" height="16" fill="#F8FAFC"/>
+    <line x1="0" y1="50" x2="482" y2="50" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="24" cy="25" r="6" fill="#10B981"/>
+    <text x="40" y="30" class="sans" font-size="14" font-weight="700" fill="#0F172A">03 · 中文输入法直出英文标点</text>
+    <rect x="364" y="13" width="96" height="24" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="412" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#047857">Alt + . , ; ' /</text>
+
+    <!-- Example Sentence -->
+    <rect x="22" y="66" width="438" height="40" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="32" y="75" width="26" height="22" rx="5" fill="#10B981"/>
+    <text x="45" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">中</text>
+    <text x="70" y="91" class="sans" font-size="13.5" fill="#1E293B">中文段落中直接打出版本号 </text>
+    <rect x="241" y="74" width="44" height="24" rx="5" fill="#DBEAFE"/>
+    <text x="263" y="91" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#1D4ED8">1.1</text>
+    <text x="293" y="91" class="sans" font-size="13.5" fill="#1E293B">，无需 Shift 切英文</text>
+
+    <!-- 5 Keycaps Row -->
+    <g transform="translate(22, 122)">
+      <rect x="0" y="0" width="80" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="40" y="22" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F172A">.</text>
+      <text x="40" y="42" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Shift → &gt;</text>
+
+      <rect x="89" y="0" width="80" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="129" y="22" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F172A">,</text>
+      <text x="129" y="42" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Shift → &lt;</text>
+
+      <rect x="178" y="0" width="80" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="218" y="22" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F172A">;</text>
+      <text x="218" y="42" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Shift → :</text>
+
+      <rect x="267" y="0" width="80" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="307" y="22" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F172A">"</text>
+      <text x="307" y="42" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Shift → '</text>
+
+      <rect x="356" y="0" width="82" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="397" y="22" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F172A">?</text>
+      <text x="397" y="42" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Shift → /</text>
+    </g>
+  </g>
+
+  <!-- RIGHT BOTTOM LEFT: Module 4 - Smart File Link Routing -->
+  <g transform="translate(506, 290)" filter="url(#cardShadow)">
+    <rect width="268" height="228" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="0" y="0" width="268" height="46" rx="16" fill="#F8FAFC"/>
+    <rect x="0" y="30" width="268" height="16" fill="#F8FAFC"/>
+    <line x1="0" y1="46" x2="268" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="22" cy="23" r="5.5" fill="#8B5CF6"/>
+    <text x="36" y="28" class="sans" font-size="13.5" font-weight="700" fill="#0F172A">04 · 链接智能分流</text>
+    <rect x="180" y="11" width="74" height="24" rx="6" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="217" y="27" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#6D28D9">Alt+Click</text>
+
+    <g transform="translate(18, 60)" class="sans" font-size="12">
+      <rect x="0" y="0" width="232" height="28" rx="6" fill="#F8FAFC"/>
+      <text x="10" y="18" font-weight="600" fill="#2563EB">.md</text>
+      <text x="58" y="18" fill="#475569">Obsidian (库内) / 默认</text>
+
+      <rect x="0" y="34" width="232" height="28" rx="6" fill="#F8FAFC"/>
+      <text x="10" y="52" font-weight="600" fill="#DC2626">.pdf</text>
+      <text x="58" y="52" fill="#475569">自定义 PDF 阅读器</text>
+
+      <rect x="0" y="68" width="232" height="28" rx="6" fill="#F8FAFC"/>
+      <text x="10" y="86" font-weight="600" fill="#059669">.png / .svg</text>
+      <text x="84" y="86" fill="#475569">照片查看器 / 矢量软件</text>
+
+      <rect x="0" y="102" width="232" height="28" rx="6" fill="#F8FAFC"/>
+      <text x="10" y="120" font-weight="600" fill="#D97706">.py / .ahk</text>
+      <text x="84" y="120" fill="#475569">定位所在目录 (防误运行)</text>
+
+      <text x="4" y="152" font-size="11" fill="#94A3B8">仅 Antigravity 生效 · CopyPop 静默协同</text>
+    </g>
+  </g>
+
+  <!-- RIGHT BOTTOM RIGHT: Module 2 - Windows Terminal Fast Scroll -->
+  <g transform="translate(792, 290)" filter="url(#cardShadow)">
+    <rect width="196" height="228" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#38BDF8"/>
+    <text x="35" y="29" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">02 · 终端翻页</text>
+    <line x1="16" y1="44" x2="180" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+    <g transform="translate(16, 62)" class="sans">
+      <rect x="0" y="0" width="164" height="42" rx="8" fill="#1E293B"/>
+      <text x="12" y="18" class="mono" font-size="11.5" font-weight="600" fill="#38BDF8">Alt + Wheel</text>
+      <text x="12" y="34" font-size="11" fill="#CBD5E1">PageUp / PageDown</text>
+
+      <rect x="0" y="52" width="164" height="42" rx="8" fill="#1E293B"/>
+      <text x="12" y="70" class="mono" font-size="11.5" font-weight="600" fill="#34D399">Shift + Wheel</text>
+      <text x="12" y="86" font-size="11" fill="#CBD5E1">5x 倍速平滑滚动</text>
+
+      <rect x="0" y="104" width="164" height="42" rx="8" fill="#1E293B"/>
+      <text x="12" y="122" class="mono" font-size="11.5" font-weight="600" fill="#A78BFA">Mouse X1 / X2</text>
+      <text x="12" y="138" font-size="11" fill="#CBD5E1">鼠标侧键单手翻页</text>
+    </g>
+  </g>
+</svg>
