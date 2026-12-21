@@ -1,0 +1,59 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>HotkeyDex · Charlie</title>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.54" y2="1">
+      <stop offset="0.000" stop-color="#B7C3D4"/>
+      <stop offset="0.250" stop-color="#485061"/>
+      <stop offset="0.500" stop-color="#242935"/>
+      <stop offset="0.750" stop-color="#646978"/>
+      <stop offset="1.000" stop-color="#151926"/>
+    </linearGradient>
+    <linearGradient id="graphite" x1="0.22" y1="0" x2="0.6" y2="1">
+      <stop offset="0.000" stop-color="#404654"/>
+      <stop offset="0.333" stop-color="#242833"/>
+      <stop offset="0.667" stop-color="#141722"/>
+      <stop offset="1.000" stop-color="#0B0D15"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.000" stop-color="#10121B"/>
+      <stop offset="0.333" stop-color="#333847"/>
+      <stop offset="0.667" stop-color="#10131B"/>
+      <stop offset="1.000" stop-color="#484B59"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.58" r="0.5">
+      <stop offset="0.000" stop-color="#3884FF" stop-opacity="0.41"/>
+      <stop offset="0.500" stop-color="#3884FF" stop-opacity="0.18"/>
+      <stop offset="1.000" stop-color="#2450F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0.22" y1="0" x2="0.59" y2="1">
+      <stop offset="0.000" stop-color="#D9FAFF"/>
+      <stop offset="0.333" stop-color="#70CDFF"/>
+      <stop offset="0.667" stop-color="#3884FF"/>
+      <stop offset="1.000" stop-color="#2450F5"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0.000" stop-color="#3884FF"/>
+      <stop offset="0.500" stop-color="#2450F5"/>
+      <stop offset="1.000" stop-color="#142672"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0.000" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="0.500" stop-color="#D9FAFF" stop-opacity="0.42"/>
+      <stop offset="1.000" stop-color="#3884FF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0.000" stop-color="#070F22"/>
+      <stop offset="1.000" stop-color="#14243B"/>
+    </linearGradient>
+  </defs>
+  <path id="shell" fill="url(#metal)" d="M128 5 C235 5 251 5 251 128 S251 251 128 251 5 251 5 128 5 5 128 5Z"/>
+  <path id="plate" fill="url(#graphite)" d="M128 8 C232 8 248 8 248 128 S248 248 128 248 8 248 8 128 8 8 128 8Z"/>
+  <path id="bezel" data-min="48" opacity="0.93" fill="none" stroke="url(#ring)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M128 14 C226 14 242 14 242 128 S242 242 128 242 14 242 14 128 14 14 128 14Z"/>
+  <path id="aura" data-min="32" fill="url(#pool)" d="M128 10 C230 10 246 10 246 128 S246 246 128 246 10 246 10 128 10 10 128 10Z"/>
+  <path id="keyDepth" data-min="32" fill="url(#edge)" d="M54 140 L75 95 Q81 77 105 77 H182 Q214 77 208 109 L194 167 Q188 192 161 192 H75 Q37 192 54 140Z"/>
+  <path id="key" fill="url(#glass)" d="M51 140 L70 81 Q76 62 98 62 H183 Q214 62 207 90 L191 150 Q186 169 165 169 H74 Q42 169 51 140Z"/>
+  <path id="keyRim" data-min="48" opacity="0.91" fill="none" stroke="url(#shine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M51 140 L70 81 Q76 62 98 62 H183 Q214 62 207 90 L191 150 Q186 169 165 169 H74 Q42 169 51 140Z"/>
+  <path id="option" fill="url(#ink)" d="M85 90 H113 L139 129 H168 L163 146 H130 L104 107 H80 Z M130 90 H179 L174 107 H142Z"/>
+  <path id="lower" data-min="48" opacity="0.64" fill="none" stroke="#70CDFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M79 190 H158 Q181 190 190 172"/>
+  <path id="signature" data-min="48" opacity="0.85" fill="none" stroke="#70CDFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M110 222 L116 212 M125 222 L131 212 M140 222 L146 212"/>
+</svg>
