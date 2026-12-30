@@ -1,4 +1,4 @@
-<img src="./assets/hotkeydex.svg" width="60" alt="HotkeyDex" /> HotkeyDex
+# <img src="./assets/hotkeydex.svg" width="44" align="absmiddle" alt=""> HotkeyDex
 
 **模块化Windows AI工作流快捷键工具箱** · Modular Windows Hotkey Toolkit for **OpenAI Codex Desktop**, **Windows Terminal**, **Antigravity**, and **Bilingual Typing**
 
